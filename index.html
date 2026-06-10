@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hex Sigil Games</title>
+<meta name="description" content="Hex Sigil Games — an independent game studio. Currently developing SeekersZero, a co-operative survival horror experience.">
+<style>
+  :root {
+    --bg: #0b0d10;
+    --panel: #12151a;
+    --text: #d8dce2;
+    --dim: #8a919c;
+    --accent: #9b5de5;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 2rem;
+  }
+  .sigil {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.5rem;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    font-weight: normal;
+    margin-bottom: 1rem;
+  }
+  .rule {
+    width: 120px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--accent), transparent);
+    margin: 1.5rem auto;
+  }
+  .project {
+    background: var(--panel);
+    border: 1px solid #1f242c;
+    padding: 1.5rem 2.5rem;
+    margin-top: 1.5rem;
+    max-width: 34rem;
+  }
+  .project h2 {
+    font-size: 1.1rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-weight: normal;
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+  }
+  .project p { color: var(--dim); line-height: 1.6; font-size: 0.95rem; }
+  footer {
+    margin-top: 3.5rem;
+    color: var(--dim);
+    font-size: 0.85rem;
+    line-height: 2;
+  }
+  a { color: var(--dim); }
+  a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <div class="sigil">&#x2B22;</div>
+  <h1>Hex Sigil Games</h1>
+  <div class="rule"></div>
+  <div class="project">
+    <h2>SeekersZero</h2>
+    <p>A co-operative survival horror experience. In development.</p>
+  </div>
+  <footer>
+    <a href="mailto:contact@hexsigil.games">contact@hexsigil.games</a><br>
+    <a href="/privacy/">Privacy Policy</a>
+  </footer>
+</body>
+</html>
